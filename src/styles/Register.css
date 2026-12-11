@@ -1,0 +1,11 @@
+.register-card {
+  max-width: 490px;
+}
+
+.register-form {
+  gap: 13px;
+}
+
+.register-terms {
+  margin-top: 2px;
+}

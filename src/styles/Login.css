@@ -1,0 +1,17 @@
+.login-card {
+  max-width: 450px;
+}
+
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.login-forgot {
+  color: #555bd9;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}

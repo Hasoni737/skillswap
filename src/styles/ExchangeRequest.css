@@ -1,0 +1,369 @@
+.exchange-request-main {
+  min-height: 775px;
+  background: #fff;
+}
+
+.exchange-request-shell {
+  width: min(1050px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.exchange-request-intro {
+  background: #f7f7ff;
+}
+
+.exchange-request-intro .exchange-request-shell {
+  padding-top: 24px;
+}
+
+.exchange-request-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #555bd9;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.exchange-request-back span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.exchange-request-intro h1 {
+  margin: 18px 0 5px;
+  color: #202641;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -1.7px;
+}
+
+.exchange-request-intro > .exchange-request-shell > p {
+  margin: 0;
+  color: #5f6479;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.exchange-request-progress {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-top: 12px;
+  border-bottom: 1px solid #e5e7ef;
+  color: #656b81;
+  font-size: 13px;
+}
+
+.exchange-request-progress__step {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.exchange-request-progress__step b {
+  width: 25px;
+  height: 25px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeeff5;
+  font-size: 12px;
+}
+
+.exchange-request-progress__step--active {
+  color: #555bdc;
+  font-weight: 700;
+}
+
+.exchange-request-progress__step--active b {
+  background: #e9eaff;
+}
+
+.exchange-request-progress__chevron {
+  margin: 0 12px;
+  color: #a0a5b7;
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.exchange-request-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: start;
+  gap: 22px;
+  padding-top: 22px;
+  padding-bottom: 48px;
+}
+
+.exchange-request-form,
+.exchange-request-summary {
+  border: 1px solid #dde1ec;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.exchange-request-form {
+  padding: 21px 23px 18px;
+}
+
+.exchange-request-form h2,
+.exchange-request-summary h2 {
+  margin: 0 0 16px;
+  color: #202641;
+  font-size: 21px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.exchange-request-skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.exchange-request-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  color: #282d45;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.exchange-request-field select,
+.exchange-request-field input,
+.exchange-request-field textarea {
+  width: 100%;
+  border: 1px solid #e0e3ed;
+  border-radius: 8px;
+  outline: none;
+  color: #353a52;
+  background-color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.exchange-request-field select {
+  height: 42px;
+  padding: 0 12px;
+}
+
+.exchange-request-field input {
+  height: 42px;
+  padding: 0 12px;
+}
+
+.exchange-request-field textarea {
+  min-height: 72px;
+  padding: 10px 12px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.exchange-request-field select:focus,
+.exchange-request-field input:focus,
+.exchange-request-field textarea:focus {
+  border-color: #7777e8;
+  box-shadow: 0 0 0 3px rgba(91, 92, 226, 0.12);
+}
+
+.exchange-request-field select[aria-invalid="true"] {
+  border-color: #bd4b5c;
+}
+
+.exchange-request-message {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.exchange-request-error {
+  margin: 12px 0 0;
+  color: #a52e42;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.exchange-request-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.exchange-request-cancel {
+  color: #555bd9;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.exchange-request-submit {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  background: #5a58dc;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 5px 13px rgba(73, 71, 190, 0.15);
+}
+
+.exchange-request-submit:hover {
+  background: #4c4ac9;
+}
+
+.exchange-request-summary {
+  padding: 19px 20px 17px;
+  background: #f7f7ff;
+  border-color: #ebeafa;
+}
+
+.exchange-request-summary h2 {
+  margin-bottom: 17px;
+  color: #555bd9;
+  font-size: 15px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.exchange-request-recipient {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dedfeb;
+}
+
+.exchange-request-recipient img {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  background: #ececff;
+}
+
+.exchange-request-recipient div,
+.exchange-request-summary__skills div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.exchange-request-recipient span,
+.exchange-request-summary__skills span {
+  color: #62677c;
+  font-size: 13px;
+}
+
+.exchange-request-recipient strong {
+  color: #202641;
+  font-size: 18px;
+}
+
+.exchange-request-summary__skills {
+  display: grid;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #dedfeb;
+}
+
+.exchange-request-summary__skills strong {
+  overflow-wrap: anywhere;
+  color: #202641;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.exchange-request-pending {
+  margin: 16px 0 0;
+  color: #62677c;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .exchange-request-shell {
+    width: calc(100% - 40px);
+  }
+
+  .exchange-request-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exchange-request-summary {
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 540px) {
+  .exchange-request-intro .exchange-request-shell {
+    padding-top: 18px;
+  }
+
+  .exchange-request-intro h1 {
+    font-size: 32px;
+  }
+
+  .exchange-request-progress {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding: 12px 0;
+    font-size: 11px;
+  }
+
+  .exchange-request-progress__step {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .exchange-request-progress__step b {
+    width: 22px;
+    height: 22px;
+  }
+
+  .exchange-request-progress__chevron {
+    display: none;
+  }
+
+  .exchange-request-skills {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exchange-request-form {
+    padding: 18px 16px;
+  }
+
+  .exchange-request-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .exchange-request-cancel {
+    padding: 8px;
+    text-align: center;
+  }
+
+  .exchange-request-submit {
+    width: 100%;
+  }
+}
